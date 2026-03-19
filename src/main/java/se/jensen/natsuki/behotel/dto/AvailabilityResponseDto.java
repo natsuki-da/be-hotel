@@ -1,7 +1,11 @@
-package se.jensen.natsuki.behotel.controller;
+package se.jensen.natsuki.behotel.dto;
 
-import java.time.LocalDateTime;
+import java.time.LocalDate;
 
-public record AvailabilityResponseDto(LocalDateTime date, boolean available, boolean checkedInAllowed,
-                                      boolean checkedOutAllowed) {
+public record AvailabilityResponseDto(LocalDate date, boolean available) {
 }
+
+
+//public record AvailabilityResponseDto(LocalDate date, boolean available, boolean checkedInAllowed,
+//                                      boolean checkedOutAllowed) {
+//}

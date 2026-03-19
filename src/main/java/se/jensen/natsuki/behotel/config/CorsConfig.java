@@ -1,14 +1,15 @@
 package se.jensen.natsuki.behotel.config;
 
-import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
-
+import org.springframework.web.servlet.config.annotation.CorsRegistry;
+import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @Configuration
-public class SecurityConfig {
-    @Bean
-    public SecurityFilterChain securityFilterChain() throws Exception {
-        http.csrf()
+public class CorsConfig implements WebMvcConfigurer {
 
+    public void addCorsMappings(CorsRegistry registry) {
+        registry.addMapping("/**")
+                .allowedOrigins("https://natsuki-da.github.io")
+                .allowedMethods("*");
     }
 }

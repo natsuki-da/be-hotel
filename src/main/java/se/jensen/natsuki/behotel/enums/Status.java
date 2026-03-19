@@ -1,4 +1,11 @@
 package se.jensen.natsuki.behotel.enums;
 
-public enum Status {
+public class Status {
+
+    public enum BookingStatus {
+        BOOKED,
+        CHECKED_IN,
+        CHECKED_OUT,
+        CANCELLED,
+    }
 }
